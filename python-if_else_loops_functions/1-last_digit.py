@@ -2,7 +2,10 @@
 import random
 number = random.randint(-10000, 10000)
 x = number
-n = abs(number) % 10
+if x >= 0:
+    n = abs(number) % 10
+else:
+    n = abs(number) % 10 * (-1)
 if n > 5 and x > 0:
     print("Last digit of {} is {} and is greater than 5".format(x, n))
 elif n == 0:

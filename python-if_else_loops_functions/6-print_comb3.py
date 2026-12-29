@@ -1,8 +1,8 @@
 #!/usr/bin/python3
-p = 0
-for j in range(1, 18, 2):
-    for i in range(80):
-        if f"{i:02d}"[0] == str(p):
-            print("{:02d}".format(i), end=", ")
-    p += 1
+for i in range(10):
+    for j in range(10):
+        if i == 8 and j == 9:
+            break
+        if i < j:
+            print("{}{}".format(i, j), end=", ")
 print(89)

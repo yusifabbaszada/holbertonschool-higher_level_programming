@@ -5,3 +5,4 @@ def uppercase(str):
         if ord(i) > 96 and ord(i) < 123:
             yeni = yeni - 32
         print("{}".format(chr(yeni)), end="")
+    return ""

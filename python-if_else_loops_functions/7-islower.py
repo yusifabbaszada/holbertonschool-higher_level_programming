@@ -2,6 +2,7 @@
 def islower(c):
     if ord(c) > 96 and ord(c) < 123:
         return True
+    return False
 
 
 print("a is {}".format("lower" if islower("a") else "upper"))

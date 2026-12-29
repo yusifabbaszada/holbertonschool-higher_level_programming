@@ -1,8 +1,7 @@
 #!/usr/bin/python3
 def uppercase(str):
-    str = list(str)
-    for i in range(len(str)):
-        if ord(str[i]) > 96 and ord(str[i]) < 123:
-            str[i] = chr(ord(str[i])-32)
-        text = "".join("{}".format(str))
-    return text
+    for i in str:
+        yeni = ord(i)
+        if ord(i) > 96 and ord(i) < 123:
+            yeni = yeni - 32
+        print(chr(yeni), end="")

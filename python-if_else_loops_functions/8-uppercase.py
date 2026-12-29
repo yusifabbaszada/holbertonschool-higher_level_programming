@@ -7,3 +7,6 @@ def uppercase(str):
             yeni = yeni - 32
         s += "{}".format(chr(yeni))
     return s
+
+
+print(uppercase(input()))

@@ -8,5 +8,6 @@ if count != 1:
 else:
     print("1 argument:")
 
-for i in range(1, len(argv)):
-    print("{}: {}".format(i, argv[i]))
+if __name__ == '__main__':
+    for i in range(1, len(argv)):
+        print("{}: {}".format(i, argv[i]))

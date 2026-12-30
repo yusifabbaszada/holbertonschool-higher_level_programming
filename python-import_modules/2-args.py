@@ -5,6 +5,8 @@ argv = sys.argv
 count = len(argv) - 1
 if count != 1:
     print("{} arguments:".format(count))
+elif count == 0:
+    print("0 arguments.")
 else:
     print("1 argument:")
 

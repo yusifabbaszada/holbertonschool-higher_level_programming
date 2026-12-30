@@ -9,6 +9,6 @@ if __name__ == "__main__":
         print(0)
     else:
         s = 0
-        for i in range(1,len(argv)):
+        for i in range(1, len(argv)):
             s = s + int(argv[i])
         print(s)

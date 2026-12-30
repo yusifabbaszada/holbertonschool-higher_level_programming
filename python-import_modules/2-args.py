@@ -4,7 +4,7 @@ import sys
 argv = sys.argv
 count = len(argv) - 1
 if count != 1:
-    print("{} arguments:".formar(count))
+    print("{} arguments:".format(count))
 else:
     print("1 argument:")
 

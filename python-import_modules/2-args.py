@@ -3,7 +3,7 @@ import sys
 
 argv = sys.argv
 count = len(argv) - 1
-if count != 1:
+if count != 1 and count != 0:
     print("{} arguments:".format(count))
 elif count == 0:
     print("0 arguments.")

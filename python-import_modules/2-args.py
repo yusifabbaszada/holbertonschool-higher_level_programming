@@ -1,15 +1,12 @@
 #!/usr/bin/python3
-y = input()
-ourl = []
-p = 0
-for i in y.split():
-    p += 1
-    ourl.append(i)
-if p != 1:
-    print("{} arguments:".format(p))
-    for j in range(len(ourl)):
-        print("{}: {}".format(j + 1, ourl[j]))
+import sys
+
+argv = sys.argv
+count = len(argv) - 1
+if count != 1:
+    print("{} arguments:".formar(count))
 else:
-    print("{} argument:".format(p))
-    for j in range(len(ourl)):
-        print("{}: {}".format(j + 1, ourl[j]))
+    print("1 argument:")
+
+for i in range(1, len(argv)):
+    print("{}: {}".format(i, argv[i]))

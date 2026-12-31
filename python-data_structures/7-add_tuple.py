@@ -1,12 +1,14 @@
 #!/usr/bin/python3
 def add_tuple(tuple_a=(), tuple_b=()):
     result = []
-    length = max(len(tuple_a), len(tuple_b))
+    length = min(len(tuple_a), len(tuple_b))
 
     for i in range(length):
-        x = tuple_a[i] if i < len(tuple_a) else 0
-        y = tuple_b[i] if i < len(tuple_b) else 0
-
-        result.append(x + y)
+        if i < len(tuple_a) and i < len(tuple_b):
+            result.append(tuple_a[i] + tuple_b[i])
+        elif i < len(tuple_a):
+            result.append(tuple_a[i])
+        else:
+            result.append(tuple_b[i])
 
     return tuple(result)

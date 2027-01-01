@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 def roman_to_int(roman_string):
     if type(roman_string) != str:
-        return "not a string"
+        return 0
     elif len(roman_string) == 0:
         return None
     x = 0
